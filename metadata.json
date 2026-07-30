@@ -1,0 +1,6 @@
+{
+  "name": "Conexión Mascota",
+  "description": "Portal interactivo de salud y gestión de perfiles de mascotas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

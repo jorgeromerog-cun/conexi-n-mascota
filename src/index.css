@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Quicksand:wght@300..700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Quicksand", sans-serif;
+  --color-primary-custom: #006492;
+  --color-primary-hover: #004b6f;
+  --color-secondary-custom: #006d37;
+  --color-secondary-container-custom: #7bf8a1;
+  --color-on-secondary-container-custom: #007239;
+  --color-background-custom: #fbf9f8;
+  --color-surface-custom: #fbf9f8;
+  --color-outline-custom: #6f7881;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 100, 146, 0.04);
+}
+
+.focused-field {
+  border-color: #006492 !important;
+  box-shadow: 0 0 0 4px rgba(0, 100, 146, 0.15) !important;
+}
+
